@@ -1,0 +1,20 @@
+# Financials Universe: Results Comparison
+
+## All Strategy Statistics
+
+Strategy        | My Sharpe       | QuantReturns Sharpe
+----------------------------------------------------
+CC-CC           | 1.2624          | 3.2321         
+OO-OO           | 0.7120          | 4.4292         
+OC-OC           | -0.0857         | -0.3209        
+CO-OC           | 0.9738          | 7.1558         
+
+## CO-OC Backtest Metrics
+
+- Start Date: 2007-01-04
+- End Date: 2025-10-03
+- CAGR (net): 0.71%
+- Annualized Stdev (net): 0.73%
+- Net Sharpe (ann.): 0.97
+- Max Drawdown (net): -0.07%
+- Annualized Turnover: 254.06%

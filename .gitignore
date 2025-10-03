@@ -1,0 +1,3 @@
+# Cache and temporary files
+data_cache/
+__pycache__/

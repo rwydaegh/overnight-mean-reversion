@@ -1,0 +1,20 @@
+# Biotech Universe: Results Comparison
+
+## All Strategy Statistics
+
+Strategy        | My Sharpe       | QuantReturns Sharpe
+----------------------------------------------------
+CC-CC           | 0.3876          | 0.4712         
+OO-OO           | 1.5212          | 2.0665         
+OC-OC           | 0.1463          | -0.1934        
+CO-OC           | 2.5068          | 4.4377         
+
+## CO-OC Backtest Metrics
+
+- Start Date: 2007-01-04
+- End Date: 2025-10-03
+- CAGR (net): 1.05%
+- Annualized Stdev (net): 0.42%
+- Net Sharpe (ann.): 2.51
+- Max Drawdown (net): -0.39%
+- Annualized Turnover: 499.72%
