@@ -1,17 +1,12 @@
 # Overnight Mean-Reversion Strategy Backtest
 
-This project contains a Python-based implementation and analysis of the "Overnight Mean-Reversion" (CO-OC) trading strategy, as described in the `strat.md` article.
-
-It includes a full backtest of the strategy, performance analysis across different asset universes, and visualization of the results.
+This project contains a Python-based implementation and analysis of the "Overnight Mean-Reversion" (CO-OC) trading strategy, as described [here](https://quantreturns.com/strategy-review/overnight-mean-reversion).
 
 ## Files
 
--   `strategy.py`: The main script to run the backtest for all universes. It calculates performance statistics, annualized turnover, and generates equity curve plots, including a version with estimated transaction costs.
+-   `strategy.py`: The main script to run the backtest for all universes. 
 -   `plot_universe.py`: A utility script to plot the normalized historical performance of assets within a specific universe.
--   `comparison.md`: A markdown file comparing the results of this implementation with the original `strat.md` article.
--   `requirements.txt`: A list of the necessary Python packages to run the scripts.
--   `plots/`: A directory where all generated charts are saved.
--   `data_cache/`: A directory where downloaded price data is cached to speed up subsequent runs.
+-   Plots, cache and results directories.
 
 ## How to Run
 
@@ -41,12 +36,6 @@ To generate a normalized performance plot for a single universe, run the `plot_u
 
 ```bash
 python plot_universe.py Biotech
-```
-
-**Example for the Financials universe:**
-
-```bash
-python plot_universe.py Financials
 ```
 
 ## Configuration
